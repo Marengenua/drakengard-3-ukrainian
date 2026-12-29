@@ -1,0 +1,18 @@
+# Drakengard 3 — Українізатор для dod3-recomp
+
+Неофіційна українська локалізація Drakengard 3 для нативного ПК-порту dod3-recomp, перекладена з японського оригіналу BLJM61043 (v1.04 + DLC). Переклад виконано за допомогою ШІ та відредаговано людиною.
+
+## Основні факти
+- Автор перекладу та збірки: Marengen (GitHub: Marengenua)
+- Актуальна версія: v1.0
+- Першоджерело: японське видання BLJM61043 (v1.04 + DLC)
+- Охоплення: основний сюжет (гілки A–D), діалоги, меню, база даних, HUD, шрифт Bona Nova (OFL), усі 6 сюжетних DLC, усі 72 трофеї та 5 груп DLC (окремий файл TROPHY.TRP), українська мова лаунчера dod3-recomp
+- Рекомендації щодо озвучення: японське озвучення та мод Undub для DLC (Canzah і Slow, прототип 0.707)
+
+## Посилання
+- Сторінка проєкту: https://marengenua.github.io/drakengard-3-ukrainian/
+- Репозиторій GitHub: https://github.com/Marengenua/drakengard-3-ukrainian
+- Завантажити останній реліз (v1.0): https://github.com/Marengenua/drakengard-3-ukrainian/releases/latest
+- Глосарій: https://github.com/Marengenua/drakengard-3-ukrainian/blob/main/GLOSSARY.md
+- Повідомити про помилку: https://github.com/Marengenua/drakengard-3-ukrainian/issues
+- ПК-порт dod3-recomp: https://github.com/soyjxck/dod3-recomp

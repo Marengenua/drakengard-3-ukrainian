@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://marengenua.github.io/drakengard-3-ukrainian/sitemap.xml

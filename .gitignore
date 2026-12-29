@@ -1,0 +1,13 @@
+# Never commit large packages, game files, or binary trophy archives to git.
+# Upload .pkg files to GitHub Releases instead.
+*.pkg
+*.iso
+*.TRP
+*.trp
+*.bak
+*.log
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
