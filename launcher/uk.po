@@ -50,16 +50,16 @@ msgstr "не вдалося записати {1}"
 #: src/install/install.cpp
 msgid "the PSN package is incomplete: {1} file is missing ({2})"
 msgid_plural "the PSN package is incomplete: {1} files are missing (the first: {2})"
-msgstr[0] "PSN-пакет неповний: бракує {1} файлу ({2})"
-msgstr[1] "PSN-пакет неповний: бракує {1} файлів ({2})"
-msgstr[2] "PSN-пакет неповний: бракує {1} файлів ({2})"
+msgstr[0] "PSN-пакет неповний: бракує {1} файла ({2})"
+msgstr[1] "PSN-пакет неповний: бракує {1} файлів (перший: {2})"
+msgstr[2] "PSN-пакет неповний: бракує {1} файлів (перший: {2})"
 
 #: src/install/install.cpp
 msgid "the PSN package is damaged: {1} file has the wrong size ({2})"
 msgid_plural "the PSN package is damaged: {1} files have the wrong size (the first: {2})"
 msgstr[0] "PSN-пакет пошкоджено: {1} файл має неправильний розмір ({2})"
-msgstr[1] "PSN-пакет пошкоджено: {1} файли мають неправильний розмір ({2})"
-msgstr[2] "PSN-пакет пошкоджено: {1} файлів має неправильний розмір ({2})"
+msgstr[1] "PSN-пакет пошкоджено: {1} файли мають неправильний розмір (перший: {2})"
+msgstr[2] "PSN-пакет пошкоджено: {1} файлів має неправильний розмір (перший: {2})"
 
 #: src/install/install.cpp
 msgid "the DLC chapters' Japanese voices need the Japanese Voice Pack: add its package too"
@@ -586,14 +586,14 @@ msgstr "диск неповний: у ньому немає списку фай�
 #: src/install/iso.cpp
 msgid "the disc image is incomplete: {1} file is missing ({2}). Make the image again"
 msgid_plural "the disc image is incomplete: {1} files are missing (the first: {2}). Make the image again"
-msgstr[0] "образ диска неповний: бракує {1} файлу ({2}). Створіть образ заново"
+msgstr[0] "образ диска неповний: бракує {1} файла ({2}). Створіть образ заново"
 msgstr[1] "образ диска неповний: бракує {1} файлів (перший: {2}). Створіть образ заново"
 msgstr[2] "образ диска неповний: бракує {1} файлів (перший: {2}). Створіть образ заново"
 
 #: src/install/iso.cpp
 msgid "the disc is incomplete: {1} file is missing ({2}). Copy the whole disc again"
 msgid_plural "the disc is incomplete: {1} files are missing (the first: {2}). Copy the whole disc again"
-msgstr[0] "диск неповний: бракує {1} файлу ({2}). Скопіюйте весь диск заново"
+msgstr[0] "диск неповний: бракує {1} файла ({2}). Скопіюйте весь диск заново"
 msgstr[1] "диск неповний: бракує {1} файлів (перший: {2}). Скопіюйте весь диск заново"
 msgstr[2] "диск неповний: бракує {1} файлів (перший: {2}). Скопіюйте весь диск заново"
 
@@ -1364,7 +1364,7 @@ msgstr "Власне"
 
 #: src/patches/sysset.cpp
 msgid "Custom ({1})"
-msgstr "Своє ({1})"
+msgstr "Власне ({1})"
 
 #: src/patches/sysset.cpp
 msgid "Quality Preset"
@@ -1458,12 +1458,12 @@ msgstr "Якість тіней"
 
 #: src/patches/sysset.cpp
 msgid "How sharp shadows are, and how many objects cast one."
-msgstr "Наскільки чіткі тіні й скільки об'єктів їх відкидають."
+msgstr "Наскільки чіткі тіні й скільки об’єктів їх відкидають."
 
 #: src/patches/sysset.cpp
 msgctxt "in-game"
 msgid "How sharp shadows are, and how many objects cast one."
-msgstr "Наскільки чіткі тіні й скільки об'єктів їх відкидають."
+msgstr "Наскільки чіткі тіні й скільки об’єктів їх відкидають."
 
 #: src/patches/sysset.cpp src/ui/launcher.cpp src/ui/settings_menu.cpp
 msgid "Off"
@@ -1485,12 +1485,12 @@ msgstr "Якість текстур"
 
 #: src/patches/sysset.cpp
 msgid "Lower is softer and lighter on memory. From the next area."
-msgstr "Нижче значення — м'якші текстури й менше навантаження на пам'ять (із наступної локації)."
+msgstr "Нижче значення — м’якші текстури й менше навантаження на пам’ять (із наступної локації)."
 
 #: src/patches/sysset.cpp
 msgctxt "in-game"
 msgid "Lower is softer and lighter on memory. From the next area."
-msgstr "Нижче значення — м'якші текстури й менше навантаження на пам'ять (із наступної локації)."
+msgstr "Нижче значення — м’якші текстури й менше навантаження на пам’ять (із наступної локації)."
 
 #: src/patches/sysset.cpp
 msgid "Character Detail"
@@ -1589,7 +1589,7 @@ msgstr "Глибина різкості, світіння та колірна к
 #: src/patches/sysset.cpp
 msgctxt "in-game"
 msgid "Depth of field, bloom and the game's colour grading."
-msgstr "Глибина різкості, сяйво та кольорокорекція гри."
+msgstr "Глибина різкості, світіння та кольорокорекція гри."
 
 #: src/patches/sysset.cpp
 msgid "Depth of Field"
@@ -1607,7 +1607,7 @@ msgstr "Розмиття ближнього й дальнього планів. 
 #: src/patches/sysset.cpp
 msgctxt "in-game"
 msgid "The blur of what is near and far. Off keeps the bloom."
-msgstr "Розмиття ближнього й дальнього плану. «Вимк.» зберігає сяйво."
+msgstr "Розмиття ближнього й дальнього плану. «Вимк.» зберігає світіння."
 
 #: src/patches/sysset.cpp
 msgid "Draw Distance"
@@ -1625,7 +1625,7 @@ msgstr "На якій відстані промальовуються об’є�
 #: src/patches/sysset.cpp
 msgctxt "in-game"
 msgid "How far away props, plants and other scenery are drawn."
-msgstr "На якій відстані відображаються об'єкти, рослини й оточення."
+msgstr "На якій відстані відображаються об’єкти, рослини й оточення."
 
 #: src/patches/sysset.cpp
 msgid "Tree Detail"
@@ -1661,7 +1661,7 @@ msgstr "Бризки крові та рамка по краях екрана п�
 #: src/patches/sysset.cpp
 msgctxt "in-game"
 msgid "Blood splashes and the low-health border over the screen."
-msgstr "Бризки крові та червона рамка при низькому здоров'ї."
+msgstr "Бризки крові та червона рамка при низькому здоров’ї."
 
 #: src/patches/sysset.cpp
 msgid "Border Only"
@@ -2187,7 +2187,7 @@ msgstr "Підказки фінальної пісні"
 
 #: src/ui/launcher.cpp
 msgid "Branch D's final song draws each note down to a line, on the note's own time. Any of the song's buttons still counts."
-msgstr "Фінальна пісня гілки D показує кожну ноту, що опускається до лінії в такт. Зараховується будь-яка з кнопок пісні."
+msgstr "Фінальна пісня Гілки D показує кожну ноту, що опускається до лінії в такт. Зараховується будь-яка з кнопок пісні."
 
 #: src/ui/launcher.cpp
 msgid "Final Song Auto-Play"
@@ -2211,7 +2211,7 @@ msgstr "Режим 6 ГБ / мало ОЗП"
 
 #: src/ui/launcher.cpp
 msgid "Applies memory-saving defaults (Low VRAM, 2 warmup/async threads, drop particle distortion) for 6 GB RAM devices."
-msgstr "Застосовує налаштування економії пам'яті (мало VRAM, 2 потоки прогріву/асинхр., без викривлення частинок) для пристроїв із 6 ГБ ОЗП."
+msgstr "Застосовує налаштування економії пам’яті (мало VRAM, 2 потоки прогріву/асинхр., без викривлення частинок) для пристроїв із 6 ГБ ОЗП."
 
 #: src/ui/launcher.cpp
 msgid "Low VRAM Mode"
@@ -2219,7 +2219,7 @@ msgstr "Режим малої VRAM"
 
 #: src/ui/launcher.cpp
 msgid "Uses smaller GPU memory blocks, frees empty blocks, and trims staging and texture caches. Recommended for Mali and 6–8 GB RAM devices."
-msgstr "Використовує менші блоки пам'яті GPU, звільняє порожні блоки та скорочує кеші. Рекомендовано для Mali та пристроїв із 6–8 ГБ ОЗП."
+msgstr "Використовує менші блоки пам’яті GPU, звільняє порожні блоки та скорочує кеші. Рекомендовано для Mali та пристроїв із 6–8 ГБ ОЗП."
 
 #: src/ui/launcher.cpp
 msgid "Incremental Scene Snapshots"
@@ -2255,11 +2255,11 @@ msgstr "Пропускає запити перекриття Vulkan на тай�
 
 #: src/ui/launcher.cpp
 msgid "Big/Prime Core Affinity"
-msgstr "Прив'язка до потужних ядер"
+msgstr "Прив’язка до потужних ядер"
 
 #: src/ui/launcher.cpp
 msgid "Pins the main, render, and encoder threads to big and prime CPU cores, keeping them off slow efficiency cores."
-msgstr "Прив'язує основний, рендер- і енкодер-потоки до потужних/prime-ядер CPU, не допускаючи їх на слабкі енергоефективні ядра."
+msgstr "Прив’язує основний, рендер- і енкодер-потоки до потужних/prime-ядер CPU, не допускаючи їх на слабкі енергоефективні ядра."
 
 #: src/ui/launcher.cpp
 msgid "Half-Res Translucency (Weak GPUs)"
@@ -2275,7 +2275,7 @@ msgstr "Вимкнути викривлення частинок"
 
 #: src/ui/launcher.cpp
 msgid "Drops particle heat-haze and distortion passes to save GPU time and memory bandwidth."
-msgstr "Прибирає проходи теплового марева та викривлення від частинок, заощаджуючи час GPU і пропускну здатність пам'яті."
+msgstr "Прибирає проходи теплового марева та викривлення від частинок, заощаджуючи час GPU і пропускну здатність пам’яті."
 
 #: src/ui/launcher.cpp
 msgid "Low Latency Mode"
@@ -2443,7 +2443,7 @@ msgstr "Вимкнути постобробку (слабкі GPU)"
 
 #: src/ui/launcher.cpp
 msgid "Disables bloom, depth of field, motion blur, radial blur, lens flares, fog volumes, and light shafts."
-msgstr "Вимикає bloom, глибину різкості, розмиття руху, радіальне розмиття, відблиски, об'ємний туман і промені світла."
+msgstr "Вимикає bloom, глибину різкості, розмиття руху, радіальне розмиття, відблиски, об’ємний туман і промені світла."
 
 #: src/ui/launcher.cpp
 msgid "Move Forward"
@@ -2694,7 +2694,7 @@ msgstr "Шрифт цього лаунчера та майстра встано�
 
 #: src/ui/launcher.cpp
 msgid "Controllers."
-msgstr "Геймпади та контролери."
+msgstr "Контролери."
 
 #: src/ui/launcher.cpp
 msgid "Decompression."
@@ -2919,15 +2919,15 @@ msgstr "ГЕЙМПАД"
 
 #: src/ui/launcher.cpp
 msgid "Press a controller button. Esc or right-click cancels."
-msgstr "Натисніть кнопку на геймпаді. Esc або права кнопка миші — скасувати."
+msgstr "Натисніть кнопку геймпада. Щоб скасувати, натисніть Esc або клацніть правою кнопкою миші."
 
 #: src/ui/launcher.cpp
 msgid "Select a game button, then press its replacement. The two bindings swap."
-msgstr "Оберіть кнопку гри, а потім натисніть її заміну. Прив'язки поміняються місцями."
+msgstr "Оберіть кнопку гри, а потім натисніть її заміну. Прив’язки поміняються місцями."
 
 #: src/ui/launcher.cpp
 msgid "Reset Controller"
-msgstr "Скинути геймпад"
+msgstr "Скинути налаштування геймпада"
 
 #: src/ui/launcher.cpp
 msgid "System driver"
@@ -3541,7 +3541,7 @@ msgstr "Без рамки"
 #: src/ui/settings_menu.cpp
 msgctxt "in-game"
 msgid "Borderless"
-msgstr "Без меж"
+msgstr "Без рамки"
 
 #: src/ui/settings_menu.cpp
 msgid "Fullscreen"
@@ -3550,7 +3550,7 @@ msgstr "На весь екран"
 #: src/ui/settings_menu.cpp
 msgctxt "in-game"
 msgid "Fullscreen"
-msgstr "Повний екран"
+msgstr "На весь екран"
 
 #: src/ui/settings_menu.cpp
 msgid "The frame rate limit. 60 is recommended."
@@ -3595,7 +3595,7 @@ msgstr "Згладжує зубчасті краї. FXAA злегка пом’�
 #: src/ui/settings_menu.cpp
 msgctxt "in-game"
 msgid "Smooths jagged edges. FXAA softens the picture slightly."
-msgstr "Згладжує краї. FXAA трохи пом'якшує зображення."
+msgstr "Згладжує краї. FXAA трохи пом’якшує зображення."
 
 #: src/ui/settings_menu.cpp
 msgid "Texture Filtering"
@@ -3748,7 +3748,7 @@ msgstr "Вимкнути звук"
 #: src/ui/settings_menu.cpp
 msgctxt "in-game"
 msgid "Mute"
-msgstr "Без звуку"
+msgstr "Вимкнути звук"
 
 #: src/ui/settings_menu.cpp
 msgid "Pause"
@@ -4266,7 +4266,7 @@ msgstr "«Висока»: глибина різкості й світіння п
 #: src/ui/settings_menu.cpp
 msgctxt "in-game"
 msgid "High: depth of field and bloom drawn smoothly above 720p."
-msgstr "Висока: плавна глибина різкості й сяйво вище 720p."
+msgstr "Висока: плавна глибина різкості й світіння вище 720p."
 
 #: src/ui/settings_menu.cpp
 msgid "Mouse Camera"
@@ -4302,7 +4302,7 @@ msgstr "«Консоль» тримає сталу швидкість стіка
 
 #: src/ui/settings_menu.cpp
 msgid "Console keeps the stick's speed at any frame rate."
-msgstr "«Консольна»: швидкість стику не змінюється за будь-якої частоти кадрів."
+msgstr "«Консольна»: швидкість стіка не змінюється за будь-якої частоти кадрів."
 
 #: src/ui/settings_menu.cpp
 msgid "Console"
@@ -5125,17 +5125,13 @@ msgctxt "speaker"
 msgid ""
 "? ? ?\n"
 "(Accord)"
-msgstr ""
-"? ? ?\n"
-"(Акорд)"
+msgstr "? ? ?"
 
 msgctxt "speaker"
 msgid ""
 "? ? ?\n"
 "(One's Brother)"
-msgstr ""
-"? ? ?\n"
-"(Брат Ван)"
+msgstr "? ? ?"
 
 msgctxt "speaker"
 msgid "A Mature Cranial Nerve"
@@ -5387,19 +5383,19 @@ msgstr "Щедре полотно"
 
 msgctxt "speaker"
 msgid "Broken Iron Lv. 1"
-msgstr "Зламане залізо Рів. 1"
+msgstr "Уламок залізної брили Рів. 1"
 
 msgctxt "speaker"
 msgid "Broken Iron Lv. 2"
-msgstr "Зламане залізо Рів. 2"
+msgstr "Уламок залізної брили Рів. 2"
 
 msgctxt "speaker"
 msgid "Broken Iron Lv. 3"
-msgstr "Зламане залізо Рів. 3"
+msgstr "Уламок залізної брили Рів. 3"
 
 msgctxt "speaker"
 msgid "Broken Iron Lv. 4"
-msgstr "Зламане залізо Рів. 4"
+msgstr "Уламок залізної брили Рів. 4"
 
 msgctxt "speaker"
 msgid "Broken Jewel"
@@ -5867,7 +5863,7 @@ msgstr "Вічне кільце Рів. 4"
 
 msgctxt "speaker"
 msgid "Experimental Weapon #7"
-msgstr "Дослідна зброя №7"
+msgstr "Експериментальна зброя №7"
 
 msgctxt "speaker"
 msgid "Explanation"
@@ -6079,19 +6075,19 @@ msgstr "Гавриїла"
 
 msgctxt "speaker"
 msgid "Gaia's Flame Lv. 1"
-msgstr "Полум’я Ґаї Рів. 1"
+msgstr "Полум’я святої Рів. 1"
 
 msgctxt "speaker"
 msgid "Gaia's Flame Lv. 2"
-msgstr "Полум’я Ґаї Рів. 2"
+msgstr "Полум’я святої Рів. 2"
 
 msgctxt "speaker"
 msgid "Gaia's Flame Lv. 3"
-msgstr "Полум’я Ґаї Рів. 3"
+msgstr "Полум’я святої Рів. 3"
 
 msgctxt "speaker"
 msgid "Gaia's Flame Lv. 4"
-msgstr "Полум’я Ґаї Рів. 4"
+msgstr "Полум’я святої Рів. 4"
 
 msgctxt "speaker"
 msgid "Galgaliel"
@@ -6263,67 +6259,67 @@ msgstr "Крижані вбивці Рів. 4"
 
 msgctxt "speaker"
 msgid "Imperial Claws Lv. 1"
-msgstr "Імперські кігті Рів. 1"
+msgstr "Кігті Святого Імператора Рів. 1"
 
 msgctxt "speaker"
 msgid "Imperial Claws Lv. 2"
-msgstr "Імперські кігті Рів. 2"
+msgstr "Кігті Святого Імператора Рів. 2"
 
 msgctxt "speaker"
 msgid "Imperial Claws Lv. 3"
-msgstr "Імперські кігті Рів. 3"
+msgstr "Кігті Святого Імператора Рів. 3"
 
 msgctxt "speaker"
 msgid "Imperial Claws Lv. 4"
-msgstr "Імперські кігті Рів. 4"
+msgstr "Кігті Святого Імператора Рів. 4"
 
 msgctxt "speaker"
 msgid "Imperial Coffin Lv. 1"
-msgstr "Імперська труна Рів. 1"
+msgstr "Труна Святого Імператора Рів. 1"
 
 msgctxt "speaker"
 msgid "Imperial Coffin Lv. 2"
-msgstr "Імперська труна Рів. 2"
+msgstr "Труна Святого Імператора Рів. 2"
 
 msgctxt "speaker"
 msgid "Imperial Coffin Lv. 3"
-msgstr "Імперська труна Рів. 3"
+msgstr "Труна Святого Імператора Рів. 3"
 
 msgctxt "speaker"
 msgid "Imperial Coffin Lv. 4"
-msgstr "Імперська труна Рів. 4"
+msgstr "Труна Святого Імператора Рів. 4"
 
 msgctxt "speaker"
 msgid "Imperial Fang Lv. 1"
-msgstr "Імперське ікло Рів. 1"
+msgstr "Ікло Святого Імператора Рів. 1"
 
 msgctxt "speaker"
 msgid "Imperial Fang Lv. 2"
-msgstr "Імперське ікло Рів. 2"
+msgstr "Ікло Святого Імператора Рів. 2"
 
 msgctxt "speaker"
 msgid "Imperial Fang Lv. 3"
-msgstr "Імперське ікло Рів. 3"
+msgstr "Ікло Святого Імператора Рів. 3"
 
 msgctxt "speaker"
 msgid "Imperial Fang Lv. 4"
-msgstr "Імперське ікло Рів. 4"
+msgstr "Ікло Святого Імператора Рів. 4"
 
 msgctxt "speaker"
 msgid "Imperial Tears Lv. 1"
-msgstr "Імперські сльози Рів. 1"
+msgstr "Сльози Святого Імператора Рів. 1"
 
 msgctxt "speaker"
 msgid "Imperial Tears Lv. 2"
-msgstr "Імперські сльози Рів. 2"
+msgstr "Сльози Святого Імператора Рів. 2"
 
 msgctxt "speaker"
 msgid "Imperial Tears Lv. 3"
-msgstr "Імперські сльози Рів. 3"
+msgstr "Сльози Святого Імператора Рів. 3"
 
 msgctxt "speaker"
 msgid "Imperial Tears Lv. 4"
-msgstr "Імперські сльози Рів. 4"
+msgstr "Сльози Святого Імператора Рів. 4"
 
 msgctxt "speaker"
 msgid "In Love"
@@ -6595,19 +6591,19 @@ msgstr "Уламок Старого світу"
 
 msgctxt "speaker"
 msgid "Once a Woman Lv. 1"
-msgstr "Колись жінка Рів. 1"
+msgstr "Сльоза дівчинки Рів. 1"
 
 msgctxt "speaker"
 msgid "Once a Woman Lv. 2"
-msgstr "Колись жінка Рів. 2"
+msgstr "Сльоза дівчинки Рів. 2"
 
 msgctxt "speaker"
 msgid "Once a Woman Lv. 3"
-msgstr "Колись жінка Рів. 3"
+msgstr "Сльоза дівчинки Рів. 3"
 
 msgctxt "speaker"
 msgid "Once a Woman Lv. 4"
-msgstr "Колись жінка Рів. 4"
+msgstr "Сльоза дівчинки Рів. 4"
 
 msgctxt "speaker"
 msgid "One"
@@ -6617,9 +6613,7 @@ msgctxt "speaker"
 msgid ""
 "One\n"
 "(One's Brother)"
-msgstr ""
-"Ван\n"
-"(Брат Ван)"
+msgstr "Ван"
 
 msgctxt "speaker"
 msgid "One's Brother"
@@ -6919,15 +6913,15 @@ msgstr "Запис D0_040_20: Мікаель"
 
 msgctxt "speaker"
 msgid "Recording D1_040_10: False Zero"
-msgstr "Запис D1_040_10: Фальш-Зеро"
+msgstr "Запис D1_040_10: Фальшива Зеро"
 
 msgctxt "speaker"
 msgid "Recording D1_040_20: False Zero"
-msgstr "Запис D1_040_20: Фальш-Зеро"
+msgstr "Запис D1_040_20: Фальшива Зеро"
 
 msgctxt "speaker"
 msgid "Recording D1_040_30: False Zero"
-msgstr "Запис D1_040_30: Фальш-Зеро"
+msgstr "Запис D1_040_30: Фальшива Зеро"
 
 msgctxt "speaker"
 msgid "Recording D2_040_10: Homunculus"
@@ -6975,15 +6969,15 @@ msgstr "Запис D4_040_30: Пірат. флот"
 
 msgctxt "speaker"
 msgid "Recording D5_040_10: Big, Juicy Crab"
-msgstr "Запис D5_040_10: Великий краб"
+msgstr "Запис D5_040_10: Апетитний краб"
 
 msgctxt "speaker"
 msgid "Recording D5_040_20: Big, Juicy Crab"
-msgstr "Запис D5_040_20: Великий краб"
+msgstr "Запис D5_040_20: Апетитний краб"
 
 msgctxt "speaker"
 msgid "Recording D5_040_30: Big, Juicy Crab"
-msgstr "Запис D5_040_30: Великий краб"
+msgstr "Запис D5_040_30: Апетитний краб"
 
 msgctxt "speaker"
 msgid "Recovery Potion (L)"
@@ -7023,19 +7017,19 @@ msgstr "Кільце скорботи Рів. 4"
 
 msgctxt "speaker"
 msgid "Robber King Lv. 1"
-msgstr "Король розбійників Рів. 1"
+msgstr "Спис узурпатора Рів. 1"
 
 msgctxt "speaker"
 msgid "Robber King Lv. 2"
-msgstr "Король розбійників Рів. 2"
+msgstr "Спис узурпатора Рів. 2"
 
 msgctxt "speaker"
 msgid "Robber King Lv. 3"
-msgstr "Король розбійників Рів. 3"
+msgstr "Спис узурпатора Рів. 3"
 
 msgctxt "speaker"
 msgid "Robber King Lv. 4"
-msgstr "Король розбійників Рів. 4"
+msgstr "Спис узурпатора Рів. 4"
 
 msgctxt "speaker"
 msgid "Roc Talon"
@@ -7439,7 +7433,7 @@ msgstr "Країна Темряви"
 
 msgctxt "speaker"
 msgid "The Land of Destinies"
-msgstr "Країна Доль"
+msgstr "Країна Майбутнього"
 
 msgctxt "speaker"
 msgid "The Land of Fish"
@@ -7783,7 +7777,7 @@ msgstr "Апетитний краб (6)"
 
 msgctxt "speaker"
 msgid "ZERO"
-msgstr "ЗЕРО"
+msgstr "Зеро"
 
 msgctxt "speaker"
 msgid "Zero"
