@@ -1,4 +1,8 @@
-<h1 align="center">Drakengard 3 — Українізатор для dod3-recomp</h1>
+<p align="center">
+  <a href="https://marengenua.github.io/drakengard-3-ukrainian/">
+    <img src="docs/social-banner.png" alt="Drakengard 3 — Українізатор для dod3-recomp" width="100%">
+  </a>
+</p>
 
 <p align="center">
   <a href="https://github.com/Marengenua/drakengard-3-ukrainian/releases/latest"><strong>Завантажити</strong></a>
